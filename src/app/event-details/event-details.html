@@ -1,0 +1,43 @@
+<section class="details-page">
+  <a class="back-link" routerLink="/events">← Retour au catalogue</a>
+
+  @if (event(); as ev) {
+    <article class="details-card">
+      <div class="details-image-wrap">
+        <img class="details-image" [src]="ev.imageUrl" [alt]="ev.title" />
+      </div>
+
+      <div class="details-content">
+        <span class="details-badge">{{ ev.category | uppercase }}</span>
+        <h1 class="details-title">{{ ev.title }}</h1>
+
+        <div class="details-meta">
+          <div class="meta-item">
+            <strong>Date :</strong>
+            <span>{{ ev.date | date: 'dd/MM/yyyy' }}</span>
+          </div>
+          <div class="meta-item">
+            <strong>Lieu :</strong>
+            <span>{{ ev.place }}</span>
+          </div>
+          <div class="meta-item">
+            <strong>Tarif :</strong>
+            @if (ev.price === 0) {
+              <span class="price-free">Gratuit</span>
+            } @else {
+              <span>{{ ev.price | currency: 'EUR' : 'symbol' : '1.0-2' }}</span>
+            }
+          </div>
+        </div>
+
+        <p class="details-description">{{ ev.description }}</p>
+      </div>
+    </article>
+  } @else {
+    <div class="not-found-box">
+      <h2>Événement introuvable</h2>
+      <p>Aucun événement ne correspond à l’identifiant « {{ id() }} ».</p>
+      <a class="btn-return" routerLink="/events">Revenir à la liste des événements</a>
+    </div>
+  }
+</section>
