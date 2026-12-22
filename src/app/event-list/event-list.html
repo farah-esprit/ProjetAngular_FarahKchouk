@@ -1,0 +1,54 @@
+<section class="page">
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Catalogue des événements</h1>
+      <p class="page-subtitle">
+        Découvrez les ateliers, conférences, rencontres et compétitions de l’association.
+      </p>
+    </div>
+
+    <div class="favorites-counter" aria-live="polite">
+      <span class="fav-icon">★</span>
+      <span>Favoris : <strong>{{ favoritesCount() }}</strong></span>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filtrer par catégorie">
+      @for (category of categories(); track category) {
+        <button
+          type="button"
+          class="filter-btn"
+          [class.active]="selectedCategory() === category"
+          (click)="selectCategory(category)"
+        >
+          {{ category }}
+        </button>
+      }
+    </div>
+
+    <div class="search-box">
+      <input
+        type="search"
+        class="search-input"
+        [(ngModel)]="searchQuery"
+        placeholder="Rechercher un événement ou un lieu..."
+        aria-label="Rechercher un événement"
+      />
+    </div>
+  </div>
+
+  <div class="events-grid">
+    @for (event of filteredEvents(); track event.id) {
+      <app-event-card
+        [event]="event"
+        [isFavorite]="isFavorite(event.id)"
+        (toggleFavorite)="onToggleFavorite($event)"
+      ></app-event-card>
+    } @empty {
+      <div class="empty-state">
+        <p>Aucun événement disponible</p>
+      </div>
+    }
+  </div>
+</section>
