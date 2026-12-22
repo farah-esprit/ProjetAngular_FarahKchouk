@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#dd0031"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg)"/>
+  <polygon points="85,48 128,68 120,126 85,148 50,126 42,68" fill="#ffffff" fill-opacity="0.2"/>
+  <text x="85" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="bold" fill="#ffffff" text-anchor="middle">A21</text>
+  <text x="150" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Angular 21 Conf</text>
+  <text x="150" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffe4e6">Signals &amp; Standalone</text>
+</svg>

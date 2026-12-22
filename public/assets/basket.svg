@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#bg)"/>
+  <circle cx="85" cy="105" r="42" fill="#ffffff" fill-opacity="0.2" stroke="#ffffff" stroke-width="3"/>
+  <path d="M43 105 H127 M85 63 V147" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+  <text x="150" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Tournoi Basket</text>
+  <text x="150" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffedd5">Compétition 3x3 Campus</text>
+</svg>
